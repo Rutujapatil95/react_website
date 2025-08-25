@@ -1,0 +1,5 @@
+# Node
+node_modules
+npm-debug.log
+.env
+git commit -m "Remove node_modules and add to .gitignore"
